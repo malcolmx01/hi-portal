@@ -1,0 +1,1 @@
+<img class="logo" src="{{ $activitydesign->project->logo ? asset('/assets/project-logo/'.$activitydesign->project->logo) : asset('/assets/hi_logo_report.png') }}" />
